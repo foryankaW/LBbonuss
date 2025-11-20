@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+
+<script>
+// Основная ссылка (Telegram APP)
+let tg_app = "tg://resolve?domain=Lucky_Bear_SpinPro_Bot/app?startapp=bXN0PTB4YzJhM2ZhNSZtPUZvcnlhJmM9VGdzZW8y"; 
+
+// Fallback (если приложение не открылось)
+let tg_web = "https://t.me/Lucky_Bear_SpinPro_Bot/app?startapp=bXN0PTB4YzJhM2ZhNSZtPUZvcnlhJmM9VGdzZW8y";
+
+function redirect() {
+    // 1) Пытаемся открыть приложение
+    window.location = tg_app;
+
+    // 2) Через 150 мс открываем веб
+    setTimeout(() => {
+        window.location = tg_web;
+    }, 150);
+}
+
+redirect();
+</script>
+
+</head>
+<body>
+Перенаправляем...
+</body>
+</html>
